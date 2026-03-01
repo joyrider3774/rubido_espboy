@@ -158,6 +158,7 @@ void GameInit()
 	CSelector_SetPosition(GameSelector, 4, 4);
 	InitBoard();
     Moves = 0;
+	SelectMusic(musNone, 0);
 	SelectMusic(musStart, 0);
 	PrintFormShown = false;
 }
@@ -265,11 +266,13 @@ void Game()
 						// if it's the winning game play the winning sound and show the form with the winning message
 						if (IsWinningGame())
 						{
+							SelectMusic(musNone, 0);
 							SelectMusic(musWinner, 0);
 							PrintFormShown = true;
 						}
 						else // show the loser messager, play loser sound
 						{
+							SelectMusic(musNone, 0);
 							SelectMusic(musLoser, 0);
 							PrintFormShown = true;
 						}
