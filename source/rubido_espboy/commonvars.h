@@ -7,13 +7,14 @@
 #include "framebuffer.h"
 #include "cselector.h"
 #include "cmainmenu.h"
+#include "savestate.h"
 #include "lib/ESPboyInit.h"
 
 typedef struct CBoardParts CBoardParts;
 typedef struct CPeg CPeg;
 typedef struct SPoint SPoint;
 typedef struct CSelector CSelector;
-
+typedef struct SaveData SaveData;
 
 
 // The diffrent difficultys
@@ -62,7 +63,6 @@ extern Framebuffer *fb;
 extern CSelector *GameSelector;
 extern bool PrintFormShown;
 extern int Moves;
-extern int BestPegsLeft[4]; // array that holds the best amount of pegs left for each difficulty
 extern int Difficulty;
 extern CBoardParts* BoardParts; // boardparts instance that will hold all the boardparts
 
@@ -76,4 +76,5 @@ extern unsigned int FrameTime, Frames;
 extern bool debugMode;
 extern int GameState; // the game state
 extern ESPboyInit myESPboy;
+extern SaveData saveData;
 #endif
