@@ -40,7 +40,7 @@ void printDebugCpuRamLoad()
 
 void setup()
 {   
-    myESPboy.begin("Rubido v1.0");
+    myESPboy.begin("Rubido v1.1");
     fb = createFramebuffer(myESPboy.tft.width(), myESPboy.tft.height(), true, false);
     initMusic();
     initSound();
